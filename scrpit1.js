@@ -1,5 +1,5 @@
 function afficher()
 {
-alert("mesage js");
+alert("message js");
 
 }
